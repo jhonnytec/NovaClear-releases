@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "1.0.20",
-                    "versionCode":  21,
+                    "version":  "1.0.21",
+                    "versionCode":  22,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.20/NovaClear-1.0.20.apk",
-                                                    "sha256":  "bf64a1a1b76c1809c2ba90506428f03e7b03fc076a0b53eed814a41fd5183e93",
-                                                    "size":  11015644
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.21/NovaClear-1.0.21.apk",
+                                                    "sha256":  "b9c840c52a8923bca0d177d6981b48d293d6ddda964c5420c902eaf10bb58ccf",
+                                                    "size":  11015650
                                                 }
                               },
-                    "notes":  "Nova Clear 1.0.20: botao da vassoura para pausar a automacao (bancos), tela de Novidades, guias sem tempo e icone do servico de acessibilidade."
+                    "notes":  "Ajustes internos e de estabilidade."
                 }
 }
