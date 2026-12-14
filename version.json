@@ -1,0 +1,14 @@
+{
+    "android":  {
+                    "version":  "1.0.19",
+                    "versionCode":  20,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.19/NovaClear-1.0.19.apk",
+                                                    "sha256":  "ced5f44829f7459fa86dd7ca2df789c612ae3ddeadb615da0e03b258fd6678cf",
+                                                    "size":  11013711
+                                                }
+                              },
+                    "notes":  "Primeira versao Nova Clear: nova identidade (nome e icone da familia Nova) e atualizacao pelo proprio app."
+                }
+}
