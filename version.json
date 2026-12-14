@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "1.0.19",
-                    "versionCode":  20,
+                    "version":  "1.0.20",
+                    "versionCode":  21,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.19/NovaClear-1.0.19.apk",
-                                                    "sha256":  "ced5f44829f7459fa86dd7ca2df789c612ae3ddeadb615da0e03b258fd6678cf",
-                                                    "size":  11013711
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.20/NovaClear-1.0.20.apk",
+                                                    "sha256":  "bf64a1a1b76c1809c2ba90506428f03e7b03fc076a0b53eed814a41fd5183e93",
+                                                    "size":  11015644
                                                 }
                               },
-                    "notes":  "Primeira versao Nova Clear: nova identidade (nome e icone da familia Nova) e atualizacao pelo proprio app."
+                    "notes":  "Nova Clear 1.0.20: botao da vassoura para pausar a automacao (bancos), tela de Novidades, guias sem tempo e icone do servico de acessibilidade."
                 }
 }
