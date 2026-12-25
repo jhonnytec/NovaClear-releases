@@ -1,16 +1,4 @@
 {
-    "android":  {
-                    "version":  "1.0.22",
-                    "versionCode":  23,
-                    "files":  {
-                                  "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.22/NovaClear-1.0.22.apk",
-                                                    "sha256":  "4d4cf53e5c2097c7d16026f1255e46e7553ae5ebc817afc2e11615acf0e4ded6",
-                                                    "size":  11015644
-                                                }
-                              },
-                    "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
-                },
     "windows":  {
                     "version":  "1.1.5",
                     "files":  {
@@ -21,5 +9,17 @@
                                           }
                               },
                     "notes":  "Veja vídeos, imagens, documentos e músicas do PC sem sair do app, marque vários para excluir e use a nova aba Lixeira."
+                },
+    "android":  {
+                    "version":  "1.0.23",
+                    "versionCode":  24,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.23/NovaClear-1.0.23.apk",
+                                                    "sha256":  "6854d2ad2fb08b29ea28b4c6c9f616968d20a86e67dd1f49fbeecc8e0dcbe0dd",
+                                                    "size":  11048416
+                                                }
+                              },
+                    "notes":  "Na aba Espaço, veja documentos, músicas e downloads, marque vários para excluir e use a nova Lixeira."
                 }
 }
