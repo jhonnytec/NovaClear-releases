@@ -12,14 +12,14 @@
                     "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
                 },
     "windows":  {
-                    "version":  "1.1.1",
+                    "version":  "1.1.2",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.1/NovaClear-Setup-1.1.1.msi",
-                                              "sha256":  "3bd9478792f5d6180496845e7d367312b694d357b422f0e6d76b5ce7a476c095",
-                                              "size":  107703831
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.2/NovaClear-Setup-1.1.2.msi",
+                                              "sha256":  "e672978903e21ffc555ba0ce7124894c4bb3234529caff5756ffd59677253eef",
+                                              "size":  107720213
                                           }
                               },
-                    "notes":  "O app já abre como administrador: é só clicar em Sim quando o Windows perguntar. A limpeza alcança mais arquivos, e a Inicialização liga e desliga todos os programas."
+                    "notes":  "Novo na Limpeza: \"Arquivos guardados pelos sites\" no Chrome e no Edge, que costumam ocupar vários GB, sem sair das suas contas."
                 }
 }
