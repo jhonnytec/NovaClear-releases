@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "1.0.21",
-                    "versionCode":  22,
+                    "version":  "1.0.22",
+                    "versionCode":  23,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.21/NovaClear-1.0.21.apk",
-                                                    "sha256":  "b9c840c52a8923bca0d177d6981b48d293d6ddda964c5420c902eaf10bb58ccf",
-                                                    "size":  11015650
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.22/NovaClear-1.0.22.apk",
+                                                    "sha256":  "4d4cf53e5c2097c7d16026f1255e46e7553ae5ebc817afc2e11615acf0e4ded6",
+                                                    "size":  11015644
                                                 }
                               },
-                    "notes":  "Ajustes internos e de estabilidade."
+                    "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
                 }
 }
