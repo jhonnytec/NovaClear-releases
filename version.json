@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.1.5",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.5/NovaClear-Setup-1.1.5.msi",
-                                              "sha256":  "f7792f820eb33b5b6c2eb766898faa9dc10730f55f89ba7fc2ecd530547f5c99",
-                                              "size":  108015126
-                                          }
-                              },
-                    "notes":  "Veja vídeos, imagens, documentos e músicas do PC sem sair do app, marque vários para excluir e use a nova aba Lixeira."
-                },
     "android":  {
                     "version":  "1.0.23",
                     "versionCode":  24,
@@ -21,5 +10,16 @@
                                                 }
                               },
                     "notes":  "Na aba Espaço, veja documentos, músicas e downloads, marque vários para excluir e use a nova Lixeira."
+                },
+    "windows":  {
+                    "version":  "1.1.8",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.8/NovaClear-Setup-1.1.8.msi",
+                                              "sha256":  "2d027cec87d8859b0d8b023106b672b264cd67cab167648975846c8f2434a277",
+                                              "size":  108031512
+                                          }
+                              },
+                    "notes":  "Miniaturas dos vídeos e fotos do OneDrive, e os arquivos do celular não aparecem mais misturados com os do PC."
                 }
 }
