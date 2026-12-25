@@ -12,14 +12,14 @@
                     "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
                 },
     "windows":  {
-                    "version":  "1.1.0",
+                    "version":  "1.1.1",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.0/NovaClear-Setup-1.1.0.msi",
-                                              "sha256":  "73285d46e6816ed30df0df2afc39ee7d3e859022d0ba8647c485b70e011beb56",
-                                              "size":  107699734
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.1/NovaClear-Setup-1.1.1.msi",
+                                              "sha256":  "3bd9478792f5d6180496845e7d367312b694d357b422f0e6d76b5ce7a476c095",
+                                              "size":  107703831
                                           }
                               },
-                    "notes":  "Primeira versão para Windows: limpeza, o que ocupa espaço no disco, programas, jogos, inicialização, temperaturas e peças do PC."
+                    "notes":  "O app já abre como administrador: é só clicar em Sim quando o Windows perguntar. A limpeza alcança mais arquivos, e a Inicialização liga e desliga todos os programas."
                 }
 }
