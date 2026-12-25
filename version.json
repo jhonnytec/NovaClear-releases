@@ -12,14 +12,14 @@
                     "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
                 },
     "windows":  {
-                    "version":  "1.1.4",
+                    "version":  "1.1.5",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.4/NovaClear-Setup-1.1.4.msi",
-                                              "sha256":  "7b90dd01375495848afb4cc44138b674aea0ef9f96d5d11c061af94bdc7d1767",
-                                              "size":  107789846
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.5/NovaClear-Setup-1.1.5.msi",
+                                              "sha256":  "f7792f820eb33b5b6c2eb766898faa9dc10730f55f89ba7fc2ecd530547f5c99",
+                                              "size":  108015126
                                           }
                               },
-                    "notes":  "Novo na Limpeza: relatórios de travamento do Windows, que podem ocupar vários GB."
+                    "notes":  "Veja vídeos, imagens, documentos e músicas do PC sem sair do app, marque vários para excluir e use a nova aba Lixeira."
                 }
 }
