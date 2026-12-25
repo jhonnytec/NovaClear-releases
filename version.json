@@ -12,14 +12,14 @@
                     "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
                 },
     "windows":  {
-                    "version":  "1.1.3",
+                    "version":  "1.1.4",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.3/NovaClear-Setup-1.1.3.msi",
-                                              "sha256":  "1ff16a1d218fb452d71af0f2a6097301e7457afc2f21fbd82fd9d4d1e3e4ad05",
-                                              "size":  107785752
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.4/NovaClear-Setup-1.1.4.msi",
+                                              "sha256":  "7b90dd01375495848afb4cc44138b674aea0ef9f96d5d11c061af94bdc7d1767",
+                                              "size":  107789846
                                           }
                               },
-                    "notes":  "Agora dá para excluir arquivos e pastas direto em \"Ver o que ocupa espaço\", com confirmação: pela Lixeira ou de vez."
+                    "notes":  "Novo na Limpeza: relatórios de travamento do Windows, que podem ocupar vários GB."
                 }
 }
