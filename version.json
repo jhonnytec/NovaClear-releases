@@ -10,5 +10,16 @@
                                                 }
                               },
                     "notes":  "No Sobre tem o site da família Nova, com os nossos outros apps."
+                },
+    "windows":  {
+                    "version":  "1.1.0",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.0/NovaClear-Setup-1.1.0.msi",
+                                              "sha256":  "73285d46e6816ed30df0df2afc39ee7d3e859022d0ba8647c485b70e011beb56",
+                                              "size":  107699734
+                                          }
+                              },
+                    "notes":  "Primeira versão para Windows: limpeza, o que ocupa espaço no disco, programas, jogos, inicialização, temperaturas e peças do PC."
                 }
 }
