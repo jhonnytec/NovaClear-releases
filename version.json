@@ -11,15 +11,15 @@
                     "notes":  "Miniaturas dos vídeos e fotos do OneDrive, e os arquivos do celular não aparecem mais misturados com os do PC."
                 },
     "android":  {
-                    "version":  "1.0.24",
-                    "versionCode":  25,
+                    "version":  "1.0.25",
+                    "versionCode":  26,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.24/NovaClear-1.0.24.apk",
-                                                    "sha256":  "e1a1a6680c8d55130310c27f8487c6de0f899cc9ae5e40cd6aa00ef2530710e9",
-                                                    "size":  11119200
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.25/NovaClear-1.0.25.apk",
+                                                    "sha256":  "d6f4bcfacb6b417650cab33f24154468be57cfb15c02ad1c37474b3c1cc20252",
+                                                    "size":  11135578
                                                 }
                               },
-                    "notes":  "Compartilhe um aplicativo instalado: toque nele na aba Limpeza e escolha \"Compartilhar APK\" ou \"Salvar APK em Downloads\". Logo mais nítido e títulos que não cortam mais."
+                    "notes":  "Teste de velocidade na aba Rede: download, upload e ping, cada um separado. Nos dados móveis, avisa antes de gastar."
                 }
 }
