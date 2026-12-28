@@ -1,16 +1,4 @@
 {
-    "android":  {
-                    "version":  "1.0.23",
-                    "versionCode":  24,
-                    "files":  {
-                                  "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.23/NovaClear-1.0.23.apk",
-                                                    "sha256":  "6854d2ad2fb08b29ea28b4c6c9f616968d20a86e67dd1f49fbeecc8e0dcbe0dd",
-                                                    "size":  11048416
-                                                }
-                              },
-                    "notes":  "Na aba Espaço, veja documentos, músicas e downloads, marque vários para excluir e use a nova Lixeira."
-                },
     "windows":  {
                     "version":  "1.1.8",
                     "files":  {
@@ -21,5 +9,17 @@
                                           }
                               },
                     "notes":  "Miniaturas dos vídeos e fotos do OneDrive, e os arquivos do celular não aparecem mais misturados com os do PC."
+                },
+    "android":  {
+                    "version":  "1.0.24",
+                    "versionCode":  25,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.24/NovaClear-1.0.24.apk",
+                                                    "sha256":  "e1a1a6680c8d55130310c27f8487c6de0f899cc9ae5e40cd6aa00ef2530710e9",
+                                                    "size":  11119200
+                                                }
+                              },
+                    "notes":  "Compartilhe um aplicativo instalado: toque nele na aba Limpeza e escolha \"Compartilhar APK\" ou \"Salvar APK em Downloads\". Logo mais nítido e títulos que não cortam mais."
                 }
 }
