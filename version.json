@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.1.8",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.1.8/NovaClear-Setup-1.1.8.msi",
-                                              "sha256":  "2d027cec87d8859b0d8b023106b672b264cd67cab167648975846c8f2434a277",
-                                              "size":  108031512
-                                          }
-                              },
-                    "notes":  "Miniaturas dos vídeos e fotos do OneDrive, e os arquivos do celular não aparecem mais misturados com os do PC."
-                },
     "android":  {
                     "version":  "1.0.25",
                     "versionCode":  26,
@@ -21,5 +10,16 @@
                                                 }
                               },
                     "notes":  "Teste de velocidade na aba Rede: download, upload e ping, cada um separado. Nos dados móveis, avisa antes de gastar."
+                },
+    "windows":  {
+                    "version":  "1.2.0",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.2.0/NovaClear-Setup-1.2.0.msi",
+                                              "sha256":  "10c04054f2d47634a79dcaebcf7ab94f7c3396ac14b387affd4328b81bd312ec",
+                                              "size":  108260887
+                                          }
+                              },
+                    "notes":  "Nova aba Uso ao vivo: quanto cada jogo e programa usa, e o FPS dos jogos. Em Sistema, a saúde dos discos em porcentagem e o teste de velocidade da internet."
                 }
 }
