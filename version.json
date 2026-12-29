@@ -12,14 +12,14 @@
                     "notes":  "Teste de velocidade na aba Rede: download, upload e ping, cada um separado. Nos dados móveis, avisa antes de gastar."
                 },
     "windows":  {
-                    "version":  "1.2.0",
+                    "version":  "1.2.1",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.2.0/NovaClear-Setup-1.2.0.msi",
-                                              "sha256":  "10c04054f2d47634a79dcaebcf7ab94f7c3396ac14b387affd4328b81bd312ec",
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.2.1/NovaClear-Setup-1.2.1.msi",
+                                              "sha256":  "398e8958f9f83ab7e263fd628b3a6aeaacac5ae53a7e0dce3f4c944c2bf4ff4e",
                                               "size":  108260887
                                           }
                               },
-                    "notes":  "Nova aba Uso ao vivo: quanto cada jogo e programa usa, e o FPS dos jogos. Em Sistema, a saúde dos discos em porcentagem e o teste de velocidade da internet."
+                    "notes":  "Em Sistema, a saúde dos discos agora mostra os desligamentos bruscos e, em mais SSDs, o total gravado."
                 }
 }
