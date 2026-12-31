@@ -12,14 +12,14 @@
                     "notes":  "Teste de velocidade na aba Rede: download, upload e ping, cada um separado. Nos dados móveis, avisa antes de gastar."
                 },
     "windows":  {
-                    "version":  "1.2.1",
+                    "version":  "1.2.2",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.2.1/NovaClear-Setup-1.2.1.msi",
-                                              "sha256":  "398e8958f9f83ab7e263fd628b3a6aeaacac5ae53a7e0dce3f4c944c2bf4ff4e",
-                                              "size":  108260887
+                                              "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/windows-1.2.2/NovaClear-Setup-1.2.2.msi",
+                                              "sha256":  "f1baf71df36edcb40be891f03f3b196772ed32f089d32c31c3728fd55e564fb9",
+                                              "size":  108264983
                                           }
                               },
-                    "notes":  "Em Sistema, a saúde dos discos agora mostra os desligamentos bruscos e, em mais SSDs, o total gravado."
+                    "notes":  "Em Sistema, a saúde aparece em mais discos SATA e USB. Um disco interno que não responde continua na lista, com um aviso."
                 }
 }
