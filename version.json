@@ -11,15 +11,15 @@
                     "notes":  "Em Sistema, a saúde aparece em mais discos SATA e USB. Um disco interno que não responde continua na lista, com um aviso."
                 },
     "android":  {
-                    "version":  "1.0.27",
-                    "versionCode":  28,
+                    "version":  "1.0.28",
+                    "versionCode":  29,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.27/NovaClear-1.0.27.apk",
-                                                    "sha256":  "d2e907cb9032a545ea7ffc989d44d66872966945d22c7584142ba454a554810b",
-                                                    "size":  21697923
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.28/NovaClear-1.0.28.apk",
+                                                    "sha256":  "71c5b6022d4c4cb3acfbc71a3d2677fcc25de1da4bdad4692de0678e601f06c1",
+                                                    "size":  21697913
                                                 }
                               },
-                    "notes":  "Menu lateral no lugar da barra de baixo, nova aba Sistema com as peças do celular e leitura opcional dos ciclos da bateria, sem computador."
+                    "notes":  "No Xiaomi, o app ensina a ver os ciclos da bateria pelo código da própria marca e avisa quando o celular não deixa medir a saúde."
                 }
 }
