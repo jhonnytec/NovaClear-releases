@@ -11,15 +11,15 @@
                     "notes":  "Em Sistema, a saúde aparece em mais discos SATA e USB. Um disco interno que não responde continua na lista, com um aviso."
                 },
     "android":  {
-                    "version":  "1.0.26",
-                    "versionCode":  27,
+                    "version":  "1.0.27",
+                    "versionCode":  28,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.26/NovaClear-1.0.26.apk",
-                                                    "sha256":  "09df9f7f01ae080b15195a6b3006715e583e52d5efe59f1645a533032f88a387",
-                                                    "size":  11151973
+                                                    "url":  "https://github.com/jhonnytec/NovaClear-releases/releases/download/android-1.0.27/NovaClear-1.0.27.apk",
+                                                    "sha256":  "d2e907cb9032a545ea7ffc989d44d66872966945d22c7584142ba454a554810b",
+                                                    "size":  21697923
                                                 }
                               },
-                    "notes":  "Saúde da bateria na aba Bateria: quanto ela ainda guarda, comparada com a de fábrica. Na maioria dos celulares é uma estimativa."
+                    "notes":  "Menu lateral no lugar da barra de baixo, nova aba Sistema com as peças do celular e leitura opcional dos ciclos da bateria, sem computador."
                 }
 }
